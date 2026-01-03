@@ -1,0 +1,699 @@
+{
+  "banks": [{
+    "bank_abbreviation": "ACEH",
+    "bank_name": "Bank Aceh Syariah",
+    "bank_code": "116"
+  }, {
+    "bank_abbreviation": "ACEH_UUS",
+    "bank_name": "Bank Agris UUS",
+    "bank_code": "1160"
+  }, {
+    "bank_abbreviation": "ACEH_SYR",
+    "bank_name": "BPD ISTIMEWA ACEH SYARIAH",
+    "bank_code": "1161"
+  }, {
+    "bank_abbreviation": "AGRIS",
+    "bank_name": "Bank IBK Indonesia",
+    "bank_code": "945"
+  }, {
+    "bank_abbreviation": "AMAR",
+    "bank_name": "BANK AMAR INDONESIA",
+    "bank_code": "1162"
+  }, {
+    "bank_abbreviation": "AGRONIAGA",
+    "bank_name": "Bank Agroniaga",
+    "bank_code": "494"
+  }, {
+    "bank_abbreviation": "ANDARA",
+    "bank_name": "Bank Andara",
+    "bank_code": "466"
+  }, {
+    "bank_abbreviation": "ANGLOMAS",
+    "bank_name": "Anglomas International Bank",
+    "bank_code": "531"
+  }, {
+    "bank_abbreviation": "ANTAR_DAERAH",
+    "bank_name": "BANK ANTAR DAERAH",
+    "bank_code": "1163"
+  }, {
+    "bank_abbreviation": "ANZ",
+    "bank_name": "Bank ANZ Indonesia",
+    "bank_code": "061"
+  }, {
+    "bank_abbreviation": "ANZ_PANIN",
+    "bank_name": "Bank ANZ PANIN",
+    "bank_code": "0610"
+  }, {
+    "bank_abbreviation": "ARTAJASA",
+    "bank_name": "ARTAJASA PEMBAYARAN ELEKTRONIK",
+    "bank_code": "987"
+  }, {
+    "bank_abbreviation": "ARTA_NIAGA_KENCANA",
+    "bank_name": "Bank Arta Niaga Kencana",
+    "bank_code": "020"
+  }, {
+    "bank_abbreviation": "ARTHA",
+    "bank_name": "Bank Artha Graha Internasional",
+    "bank_code": "037"
+  }, {
+    "bank_abbreviation": "ARTOS",
+    "bank_name": "Bank ARTOS/ Bank Jago",
+    "bank_code": "542"
+  }, {
+    "bank_abbreviation": "BALI",
+    "bank_name": "BPD Bali",
+    "bank_code": "129"
+  }, {
+    "bank_abbreviation": "BISNIS_INTERNASIONAL",
+    "bank_name": "Bank Bisnis Internasional",
+    "bank_code": "459"
+  }, {
+    "bank_abbreviation": "BANGKOK",
+    "bank_name": "Bangkok Bank",
+    "bank_code": "040"
+  }, {
+    "bank_abbreviation": "BANTEN",
+    "bank_name": "BPD Banten",
+    "bank_code": "558"
+  }, {
+    "bank_abbreviation": "BARCLAYS",
+    "bank_name": "BANK BARCLAYS INDONESIA",
+    "bank_code": "525"
+  }, {
+    "bank_abbreviation": "BCA",
+    "bank_name": "Bank Central Asia",
+    "bank_code": "014"
+  }, {
+    "bank_abbreviation": "BCA_SYR",
+    "bank_name": "Bank Central Asia (BCA) Syariah",
+    "bank_code": "536"
+  }, {
+    "bank_abbreviation": "BENGKULU",
+    "bank_name": "Bank Bengkulu",
+    "bank_code": "133"
+  }, {
+    "bank_abbreviation": "BJB",
+    "bank_name": "Bank Jawa Barat(BJB)",
+    "bank_code": "110"
+  }, {
+    "bank_abbreviation": "BJB_SYR",
+    "bank_name": "Bank BJB Syariah",
+    "bank_code": "425"
+  }, {
+    "bank_abbreviation": "BNI",
+    "bank_name": "Bank Negara Indonesia(BNI)",
+    "bank_code": "009"
+  }, {
+    "bank_abbreviation": "BNI_SYR",
+    "bank_name": "Bank BNI Syariah",
+    "bank_code": "427"
+  }, {
+    "bank_abbreviation": "BOC",
+    "bank_name": "BANK OF CHINA LIMITED",
+    "bank_code": "069"
+  }, {
+    "bank_abbreviation": "BRI",
+    "bank_name": "Bank Rakyat Indonesia(BRI)",
+    "bank_code": "002"
+  }, {
+    "bank_abbreviation": "BRI_SYR",
+    "bank_name": "Bank BRI Syariah",
+    "bank_code": "422"
+  }, {
+    "bank_abbreviation": "BNP_PARIBAS",
+    "bank_name": "Bank BNP Paribas",
+    "bank_code": "1450"
+  }, {
+    "bank_abbreviation": "BOA",
+    "bank_name": "BANK OF AMERICA NA",
+    "bank_code": "033"
+  }, {
+    "bank_abbreviation": "BPRKS",
+    "bank_name": "BPR KS",
+    "bank_code": "688"
+  }, {
+    "bank_abbreviation": "BSI",
+    "bank_name": "Bank Syariah Indonesia(BSI)",
+    "bank_code": "4510"
+  }, {
+    "bank_abbreviation": "BTN",
+    "bank_name": "Bank Tabungan Negara (BTN)",
+    "bank_code": "200"
+  }, {
+    "bank_abbreviation": "BTN_UUS",
+    "bank_name": "Bank Tabungan Negara (BTN) UUS",
+    "bank_code": "2000"
+  }, {
+    "bank_abbreviation": "BTPN",
+    "bank_name": "Bank BTPN",
+    "bank_code": "213"
+  }, {
+    "bank_abbreviation": "BTPN_SYARIAH",
+    "bank_name": "BTPN Syariah",
+    "bank_code": "5470"
+  }, {
+    "bank_abbreviation": "BTPN_SYR",
+    "bank_name": "Bank BTPN Syariah",
+    "bank_code": "547"
+  }, {
+    "bank_abbreviation": "BUKOPIN",
+    "bank_name": "Wokee/Bukopin",
+    "bank_code": "441"
+  }, {
+    "bank_abbreviation": "BUKOPIN_SYR",
+    "bank_name": "Bank Bukopin Syariah",
+    "bank_code": "521"
+  }, {
+    "bank_abbreviation": "BUMI_ARTA",
+    "bank_name": "Bank Bumi Arta",
+    "bank_code": "076"
+  }, {
+    "bank_abbreviation": "BUMIPUTERA",
+    "bank_name": "BANK BUMIPUTERA",
+    "bank_code": "4850"
+  }, {
+    "bank_abbreviation": "CAPITAL",
+    "bank_name": "Bank Capital Indonesia",
+    "bank_code": "054"
+  }, {
+    "bank_abbreviation": "CENTRATAMA",
+    "bank_name": "BANK CENTRATAMA",
+    "bank_code": "5590"
+  }, {
+    "bank_abbreviation": "CHINACONS",
+    "bank_name": "BANK CHINA CONSTRUCTION",
+    "bank_code": "9490"
+  }, {
+    "bank_abbreviation": "CHINATRUST",
+    "bank_name": "CTBC Indonesia",
+    "bank_code": "949"
+  }, {
+    "bank_abbreviation": "CNB",
+    "bank_name": "Centratama Nasional Bank(CNB)",
+    "bank_code": "559"
+  }, {
+    "bank_abbreviation": "CIMB",
+    "bank_name": "Bank CIMB Niaga",
+    "bank_code": "022"
+  }, {
+    "bank_abbreviation": "CIMB_UUS",
+    "bank_name": "Bank CIMB Niaga UUS",
+    "bank_code": "0220"
+  }, {
+    "bank_abbreviation": "CIMB_REKENING_PONSEL",
+    "bank_name": "Bank CIMB Niaga REKENING PONSEL",
+    "bank_code": "0221"
+  }, {
+    "bank_abbreviation": "CITIBANK",
+    "bank_name": "Citibank",
+    "bank_code": "031"
+  }, {
+    "bank_abbreviation": "COMMONWEALTH",
+    "bank_name": "Bank Commonwealth",
+    "bank_code": "950"
+  }, {
+    "bank_abbreviation": "BPD_DIY",
+    "bank_name": "BPD DIY",
+    "bank_code": "112"
+  }, {
+    "bank_abbreviation": "BPD_DIY_SYR",
+    "bank_name": "BANK PEMBANGUNAN DAERAH DIY UNIT USAHA SYARIAH",
+    "bank_code": "1121"
+  }, {
+    "bank_abbreviation": "DANAMON",
+    "bank_name": "Bank Danamon",
+    "bank_code": "011"
+  }, {
+    "bank_abbreviation": "DANAMON_UUS",
+    "bank_name": "Bank Danamon UUS",
+    "bank_code": "0110"
+  }, {
+    "bank_abbreviation": "DBS",
+    "bank_name": "Bank DBS Indonesia",
+    "bank_code": "046"
+  }, {
+    "bank_abbreviation": "DEUTSCHE",
+    "bank_name": "Deutsche Bank",
+    "bank_code": "067"
+  }, {
+    "bank_abbreviation": "DINAR_INDONESIA",
+    "bank_name": "Bank Dinar Indonesia",
+    "bank_code": "526"
+  }, {
+    "bank_abbreviation": "DIPO",
+    "bank_name": "BANK DIPO INTERNATIONAL",
+    "bank_code": "5230"
+  }, {
+    "bank_abbreviation": "DKI",
+    "bank_name": "Bank DKI",
+    "bank_code": "111"
+  }, {
+    "bank_abbreviation": "DKI_UUS",
+    "bank_name": "Bank DKI UUS",
+    "bank_code": "778"
+  }, {
+    "bank_abbreviation": "EKA",
+    "bank_name": "Bank EKA",
+    "bank_code": "699"
+  }, {
+    "bank_abbreviation": "EKONOMI_RAHARJA",
+    "bank_name": "BANK EKONOMI RAHARJA",
+    "bank_code": "087"
+  }, {
+    "bank_abbreviation": "FAMA",
+    "bank_name": "Bank Fama International",
+    "bank_code": "562"
+  }, {
+    "bank_abbreviation": "GANESHA",
+    "bank_name": "Bank Ganesha",
+    "bank_code": "161"
+  }, {
+    "bank_abbreviation": "HANA",
+    "bank_name": "LINE Bank/KEB Hana",
+    "bank_code": "484"
+  }, {
+    "bank_abbreviation": "HARDA_INTERNASIONAL",
+    "bank_name": "Allo Bank/Bank Harda Internasional",
+    "bank_code": "567"
+  }, {
+    "bank_abbreviation": "HIMPUNAN_SAUDARA",
+    "bank_name": "Bank Himpunan Saudara 1906",
+    "bank_code": "2120"
+  }, {
+    "bank_abbreviation": "HSBC",
+    "bank_name": "HSBC",
+    "bank_code": "041"
+  }, {
+    "bank_abbreviation": "ICBC",
+    "bank_name": "Bank ICBC Indonesia",
+    "bank_code": "164"
+  }, {
+    "bank_abbreviation": "INA_PERDANA",
+    "bank_name": "Bank Ina Perdana",
+    "bank_code": "513"
+  }, {
+    "bank_abbreviation": "INDEX_SELINDO",
+    "bank_name": "Bank Index Selindo",
+    "bank_code": "555"
+  }, {
+    "bank_abbreviation": "INDIA",
+    "bank_name": "Bank of India Indonesia",
+    "bank_code": "146"
+  }, {
+    "bank_abbreviation": "JAGO",
+    "bank_name": "BANK JAGO TBK",
+    "bank_code": "5421"
+  }, {
+    "bank_abbreviation": "JAMBI",
+    "bank_name": "Bank Jambi",
+    "bank_code": "115"
+  }, {
+    "bank_abbreviation": "JASA_JAKARTA",
+    "bank_name": "Bank Jasa Jakarta",
+    "bank_code": "472"
+  }, {
+    "bank_abbreviation": "JAWA_TENGAH",
+    "bank_name": "Bank Jateng",
+    "bank_code": "113"
+  }, {
+    "bank_abbreviation": "JAWA_TENGAH_UUS",
+    "bank_name": "BPD JAWA TENGAH UNIT USAHA SYARIAH",
+    "bank_code": "1130"
+  }, {
+    "bank_abbreviation": "JATIM",
+    "bank_name": "Bank Jatim",
+    "bank_code": "114"
+  }, {
+    "bank_abbreviation": "JAWA_TIMUR",
+    "bank_name": "BPD Jawa Timur",
+    "bank_code": "1140"
+  }, {
+    "bank_abbreviation": "JATIM_UUS",
+    "bank_name": "Bank Jatim UUS",
+    "bank_code": "1141"
+  }, {
+    "bank_abbreviation": "JPMORGAN",
+    "bank_name": "JPMORGAN CHASE BANK",
+    "bank_code": "032"
+  }, {
+    "bank_abbreviation": "JTRUST",
+    "bank_name": "Bank JTrust Indonesia",
+    "bank_code": "095"
+  }, {
+    "bank_abbreviation": "KALIMANTAN_BARAT",
+    "bank_name": "BPD Kalimantan Barat/Kalbar",
+    "bank_code": "123"
+  }, {
+    "bank_abbreviation": "KALIMANTAN_BARAT_UUS",
+    "bank_name": "BPD Kalimantan Barat UUS",
+    "bank_code": "1230"
+  }, {
+    "bank_abbreviation": "KALIMANTAN_SELATAN",
+    "bank_name": "BPD Kalimantan Selatan/Kalsel",
+    "bank_code": "122"
+  }, {
+    "bank_abbreviation": "KALIMANTAN_SELATAN_UUS",
+    "bank_name": "BPD Kalimantan Selatan UUS",
+    "bank_code": "1220"
+  }, {
+    "bank_abbreviation": "KALIMANTAN_TENGAH",
+    "bank_name": "BPD Kalimantan Tengah (Kalteng)",
+    "bank_code": "125"
+  }, {
+    "bank_abbreviation": "KALIMANTAN_TIMUR",
+    "bank_name": "BPD Kalimantan Timur",
+    "bank_code": "124"
+  }, {
+    "bank_abbreviation": "KALIMANTAN_TIMUR_UUS",
+    "bank_name": "BPD Kalimantan Timur UUS",
+    "bank_code": "1240"
+  }, {
+    "bank_abbreviation": "KESEJAHTERAAN_EKONOMI",
+    "bank_name": "Seabank/Bank Kesejahteraan Ekonomi(BKE)",
+    "bank_code": "535"
+  }, {
+    "bank_abbreviation": "LAMPUNG",
+    "bank_name": "BPD Lampung",
+    "bank_code": "121"
+  }, {
+    "bank_abbreviation": "MALUKU",
+    "bank_name": "Bank Maluku",
+    "bank_code": "131"
+  }, {
+    "bank_abbreviation": "MANDIRI",
+    "bank_name": "Bank Mandiri",
+    "bank_code": "008"
+  }, {
+    "bank_abbreviation": "MANDIRI_SYR",
+    "bank_name": "Bank Syariah Mandiri",
+    "bank_code": "451"
+  }, {
+    "bank_abbreviation": "MANDIRI_TASPEN",
+    "bank_name": "Bank Mandiri Taspen Pos",
+    "bank_code": "5640"
+  }, {
+    "bank_abbreviation": "MANTAP",
+    "bank_name": "Bank MANTAP",
+    "bank_code": "564"
+  }, {
+    "bank_abbreviation": "MULTI_ARTA_SENTOSA",
+    "bank_name": "Bank Multi Arta Sentosa(MAS)",
+    "bank_code": "548"
+  }, {
+    "bank_abbreviation": "MASPION",
+    "bank_name": "Bank Maspion Indonesia",
+    "bank_code": "157"
+  }, {
+    "bank_abbreviation": "MAYAPADA",
+    "bank_name": "Bank Mayapada",
+    "bank_code": "097"
+  }, {
+    "bank_abbreviation": "MAYBANK",
+    "bank_name": "Bank Maybank",
+    "bank_code": "016"
+  }, {
+    "bank_abbreviation": "MAYBANK_SYR",
+    "bank_name": "Bank Maybank Syariah Indonesia",
+    "bank_code": "947"
+  }, {
+    "bank_abbreviation": "MAYBANK_UUS",
+    "bank_name": "Bank Maybank Syariah Indonesia UUS",
+    "bank_code": "0160"
+  }, {
+    "bank_abbreviation": "MAYORA",
+    "bank_name": "Bank Mayora Indonesia",
+    "bank_code": "553"
+  }, {
+    "bank_abbreviation": "MEGA",
+    "bank_name": "Bank Mega",
+    "bank_code": "426"
+  }, {
+    "bank_abbreviation": "MEGA_SYR",
+    "bank_name": "Bank Mega Syariah",
+    "bank_code": "506"
+  }, {
+    "bank_abbreviation": "MESTIKA_DHARMA",
+    "bank_name": "Bank Mestika Dharma",
+    "bank_code": "151"
+  }, {
+    "bank_abbreviation": "METRO_EXPRESS",
+    "bank_name": "BANK METRO EXPRESS",
+    "bank_code": "1520"
+  }, {
+    "bank_abbreviation": "MNC_INTERNASIONAL",
+    "bank_name": "Motion/Bank MNC Internasional",
+    "bank_code": "485"
+  }, {
+    "bank_abbreviation": "MUAMALAT",
+    "bank_name": "Bank Muamalat Indonesia",
+    "bank_code": "147"
+  }, {
+    "bank_abbreviation": "MITRA_NIAGA",
+    "bank_name": "Bank Mitra Niaga",
+    "bank_code": "491"
+  }, {
+    "bank_abbreviation": "MIZUHO",
+    "bank_name": "Bank Mizuho Indonesia",
+    "bank_code": "048"
+  }, {
+    "bank_abbreviation": "MUTIARA",
+    "bank_name": "Bank MUTIARA",
+    "bank_code": "10010"
+  }, {
+    "bank_abbreviation": "MULTICOR",
+    "bank_name": "Bank MULTICOR",
+    "bank_code": "10006"
+  }, {
+    "bank_abbreviation": "NATIONALNOBU",
+    "bank_name": "Bank National Nobu",
+    "bank_code": "503"
+  }, {
+    "bank_abbreviation": "NIAGA_SYR",
+    "bank_name": "BANK NIAGA TBK. SYARIAH",
+    "bank_code": "583"
+  }, {
+    "bank_abbreviation": "NUSA_TENGGARA_BARAT",
+    "bank_name": "BPD Nusa Tenggara Barat(NTB)",
+    "bank_code": "128"
+  }, {
+    "bank_abbreviation": "NUSA_TENGGARA_BARAT_UUS",
+    "bank_name": "BPD Nusa Tenggara Barat (NTB) UUS",
+    "bank_code": "1280"
+  }, {
+    "bank_abbreviation": "NUSA_TENGGARA_TIMUR",
+    "bank_name": "BPD Nusa Tenggara Timur(NTT)",
+    "bank_code": "130"
+  }, {
+    "bank_abbreviation": "NUSANTARA_PARAHYANGAN",
+    "bank_name": "Bank Nusantara Parahyangan",
+    "bank_code": "145"
+  }, {
+    "bank_abbreviation": "OCBC",
+    "bank_name": "Bank OCBC NISP",
+    "bank_code": "028"
+  }, {
+    "bank_abbreviation": "OCBC_UUS",
+    "bank_name": "Bank OCBC NISP UUS",
+    "bank_code": "0280"
+  }, {
+    "bank_abbreviation": "PANIN",
+    "bank_name": "Bank Panin",
+    "bank_code": "019"
+  }, {
+    "bank_abbreviation": "PANIN_SYR",
+    "bank_name": "Panin Dubai Syariah",
+    "bank_code": "517"
+  }, {
+    "bank_abbreviation": "PAPUA",
+    "bank_name": "Bank Papua",
+    "bank_code": "132"
+  }, {
+    "bank_abbreviation": "PERMATA",
+    "bank_name": "Bank Permata",
+    "bank_code": "013"
+  }, {
+    "bank_abbreviation": "PERMATA_UUS",
+    "bank_name": "Bank Permata UUS",
+    "bank_code": "0130"
+  }, {
+    "bank_abbreviation": "PRIMA_MASTER",
+    "bank_name": "Bank Prima Master",
+    "bank_code": "520"
+  }, {
+    "bank_abbreviation": "PUNDI",
+    "bank_name": "BANK PUNDI INDONESIA",
+    "bank_code": "584"
+  }, {
+    "bank_abbreviation": "QNB_KESAWAN",
+    "bank_name": "QNB KESAWAN",
+    "bank_code": "167"
+  }, {
+    "bank_abbreviation": "QNB_INDONESIA",
+    "bank_name": "QNB Indonesia",
+    "bank_code": "1670"
+  }, {
+    "bank_abbreviation": "OKE",
+    "bank_name": "Bank Oke Indonesia",
+    "bank_code": "5260"
+  }, {
+    "bank_abbreviation": "RABOBANK",
+    "bank_name": "Rabobank International Indonesia",
+    "bank_code": "089"
+  }, {
+    "bank_abbreviation": "RESONA",
+    "bank_name": "Bank Resona Perdania",
+    "bank_code": "047"
+  }, {
+    "bank_abbreviation": "RIAU_DAN_KEPRI",
+    "bank_name": "BPD Riau Dan Kepri",
+    "bank_code": "119"
+  }, {
+    "bank_abbreviation": "RIAU_DAN_KEPRI_UUS",
+    "bank_name": "BPD Riau Dan Kepri UUS",
+    "bank_code": "1190"
+  }, {
+    "bank_abbreviation": "ROYAL",
+    "bank_name": "Blu/BCA Digital",
+    "bank_code": "5010"
+  }, {
+    "bank_abbreviation": "SAHABAT_PURBA_DANARTA",
+    "bank_name": "BANK PURBA DANARTA",
+    "bank_code": "5471"
+  }, {
+    "bank_abbreviation": "SAHABAT_SAMPOERNA",
+    "bank_name": "Bank Sahabat Sampoerna",
+    "bank_code": "523"
+  }, {
+    "bank_abbreviation": "SBI_INDONESIA",
+    "bank_name": "Bank SBI Indonesia",
+    "bank_code": "498"
+  }, {
+    "bank_abbreviation": "SHINHAN",
+    "bank_name": "Bank Shinhan Indonesia",
+    "bank_code": "152"
+  }, {
+    "bank_abbreviation": "SINARMAS",
+    "bank_name": "Bank Sinarmas",
+    "bank_code": "153"
+  }, {
+    "bank_abbreviation": "SINARMAS_UUS",
+    "bank_name": "Bank Sinarmas UUS",
+    "bank_code": "1530"
+  }, {
+    "bank_abbreviation": "STANDARD_CHARTERED",
+    "bank_name": "Standard Chartered Bank",
+    "bank_code": "050"
+  }, {
+    "bank_abbreviation": "SULAWESI",
+    "bank_name": "Bank Sulteng",
+    "bank_code": "134"
+  }, {
+    "bank_abbreviation": "SULAWESI_TENGGARA",
+    "bank_name": "Bank Sultra",
+    "bank_code": "135"
+  }, {
+    "bank_abbreviation": "SULSELBAR",
+    "bank_name": "Bank Sulselbar",
+    "bank_code": "126"
+  }, {
+    "bank_abbreviation": "SULSELBAR_UUS",
+    "bank_name": "Bank Sulselbar UUS",
+    "bank_code": "1260"
+  }, {
+    "bank_abbreviation": "SULUT",
+    "bank_name": "BPD Sulawesi Utara(SulutGo)",
+    "bank_code": "127"
+  }, {
+    "bank_abbreviation": "SUMATERA_BARAT",
+    "bank_name": "BPD Sumatera Barat",
+    "bank_code": "118"
+  }, {
+    "bank_abbreviation": "SUMATERA_BARAT_UUS",
+    "bank_name": "BPD Sumatera Barat UUS",
+    "bank_code": "1180"
+  }, {
+    "bank_abbreviation": "NAGARI",
+    "bank_name": "BANK NAGARI",
+    "bank_code": "1181"
+  }, {
+    "bank_abbreviation": "SUMSEL_BABEL",
+    "bank_name": "BPD Sumsel Babel",
+    "bank_code": "120"
+  }, {
+    "bank_abbreviation": "SUMSEL_DAN_BABEL",
+    "bank_name": "Bank Sumsel Babel",
+    "bank_code": "1200"
+  }, {
+    "bank_abbreviation": "SUMSEL_DAN_BABEL_UUS",
+    "bank_name": "Bank Sumsel Dan Babel UUS",
+    "bank_code": "1201"
+  }, {
+    "bank_abbreviation": "SUMUT",
+    "bank_name": "Bank Sumut",
+    "bank_code": "117"
+  }, {
+    "bank_abbreviation": "SUMUT_UUS",
+    "bank_name": "Bank Sumut UUS",
+    "bank_code": "1170"
+  }, {
+    "bank_abbreviation": "MITSUI",
+    "bank_name": "Bank Sumitomo Mitsui Indonesia",
+    "bank_code": "045"
+  }, {
+    "bank_abbreviation": "TOKYO",
+    "bank_name": "Bank of Tokyo",
+    "bank_code": "042"
+  }, {
+    "bank_abbreviation": "UOB",
+    "bank_name": "TMRW/Bank UOB Indonesia",
+    "bank_code": "023"
+  }, {
+    "bank_abbreviation": "VICTORIA_INTERNASIONAL",
+    "bank_name": "Bank Victoria International",
+    "bank_code": "566"
+  }, {
+    "bank_abbreviation": "VICTORIA_SYR",
+    "bank_name": "Bank Victoria Syariah",
+    "bank_code": "405"
+  }, {
+    "bank_abbreviation": "WOORI",
+    "bank_name": "Bank Woori Saudara",
+    "bank_code": "212"
+  }, {
+    "bank_abbreviation": "YUDHA_BHAKTI",
+    "bank_name": "Neo Commerce/Bank Yudha Bhakti(BNC)",
+    "bank_code": "490"
+  }, {
+    "bank_abbreviation": "DAERAH_ISTIMEWA_UUS",
+    "bank_name": "BPD_Daerah_Istimewa_Yogyakarta_(DIY)",
+    "bank_code": "1120"
+  }, {
+    "bank_abbreviation": "CCB",
+    "bank_name": "CCB Indonesia",
+    "bank_code": "088"
+  }, {
+    "bank_abbreviation": "RBS",
+    "bank_name": "Royal Bank of Scotland (RBS)",
+    "bank_code": "501"
+  }, {
+    "bank_abbreviation": "OVO",
+    "bank_name": "OVO",
+    "bank_code": "10001"
+  }, {
+    "bank_abbreviation": "DANA",
+    "bank_name": "DANA",
+    "bank_code": "10002"
+  }, {
+    "bank_abbreviation": "GOPAY",
+    "bank_name": "GOPAY",
+    "bank_code": "10003"
+  }, {
+    "bank_abbreviation": "SHOPEEPAY",
+    "bank_name": "SHOPEEPAY",
+    "bank_code": "10008"
+  }, {
+    "bank_abbreviation": "LINKAJA",
+    "bank_name": "LINKAJA",
+    "bank_code": "10009"
+  }]
+}
